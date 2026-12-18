@@ -2,7 +2,7 @@ import base64
 import os
 import google.generativeai as genai
 
-genai.configure(api_key="AIzaSyBRWST5R3JJee7QH2v1KeYt_BP7wEZ3aac")
+genai.configure(api_key=os.environ["GEMINI_API_KEY"])
 
 model = genai.GenerativeModel("models/gemini-3-flash-preview")
 
