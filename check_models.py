@@ -2,7 +2,7 @@
 import google.generativeai as genai
 import os
 
-genai.configure(api_key="AIzaSyBRWST5R3JJee7QH2v1KeYt_BP7wEZ3aac")
+genai.configure(api_key=os.environ["GEMINI_API_KEY"])
 
 try:
     print("Listing models...")
